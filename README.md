@@ -2,7 +2,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Omar+Drissi+%F0%9F%91%8B;Full-Stack+Java+%2F+Angular+Developer;3%2B+Years+of+Experience+%F0%9F%92%BC;Oracle+AI+%26+OCI+Certified+%F0%9F%8F%85;Cloud+%26+DevOps+Enthusiast+%E2%98%81%EF%B8%8F;Building+Scalable+Systems+%F0%9F%9A%80)](https://git.io/typing-svg)
 
-<img src="https://www.qedgetech.com/wp-content/uploads/java-fullstack.jpg" alt="Banner" width="100%" />
+<img src="./omar.png" alt="Banner" width="100%" />
 
 <br/>
 
